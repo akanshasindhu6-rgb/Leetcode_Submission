@@ -1,14 +1,15 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        for(int i =0 ; i<nums.size() ; i ++){
-            for(int j =i+1 ; j<nums.size();j++){
-                if(nums[i]+nums[j]==target){
-                    return {i , j};
-                    break;
-                }
-            }
+       map<int ,int> mpp;
+       for(int i =0 ; i<nums.size();i++){
+        int num =nums[i];
+        int moreneeded =target - num;
+        if(mpp.find(moreneeded)!=mpp.end()){
+            return{mpp[moreneeded] , i};
         }
-        return {0};
+        mpp[num]=i;
+       }
+       return{-1 ,-1};
     }
 };
