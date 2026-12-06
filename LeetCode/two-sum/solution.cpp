@@ -1,15 +1,25 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-       map<int ,int> mpp;
-       for(int i =0 ; i<nums.size();i++){
-        int num =nums[i];
-        int moreneeded =target - num;
-        if(mpp.find(moreneeded)!=mpp.end()){
-            return{mpp[moreneeded] , i};
-        }
-        mpp[num]=i;
+       vector<pair<int , int>> v;
+       for(int i =0 ; i<nums.size(); i++){
+        v.push_back({nums[i] , i});
        }
-       return{-1 ,-1};
+       sort(v.begin(), v.end());
+       int l =0;
+       int r =nums.size()-1;
+       while(l<r){
+        int sum =v[l].first +v[r].first;
+        if(sum ==target){
+            return {v[l].second ,v[r].second};
+        }
+        else if(sum<target){
+            l++;
+        }
+        else{
+            r--;
+        }
+       }
+       return{-1 , -1 };
     }
 };
