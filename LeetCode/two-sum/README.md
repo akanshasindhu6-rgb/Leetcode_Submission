@@ -8,8 +8,8 @@
 | **Solved On** | December 6, 2026 |
 | **Tags** | Array, Hash Table |
 | **Link** | [View Problem](https://leetcode.com/problems/two-sum/) |
-| **Runtime** | 44 ms |
-| **Memory** | 14.2 MB |
+| **Runtime** | 3 ms |
+| **Memory** | 15 MB |
 
 ## Problem Description
 
