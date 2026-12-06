@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [4Sum](./LeetCode/4sum) - *Medium*
 - [3Sum](./LeetCode/3sum) - *Medium*
 - [Two Sum](./LeetCode/two-sum) - *Easy*
 - [Longest Palindromic Substring](./LeetCode/Medium/Longest%20Palindromic%20Substring) - *Medium*
