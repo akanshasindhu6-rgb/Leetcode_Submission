@@ -8,8 +8,8 @@
 | **Solved On** | December 7, 2026 |
 | **Tags** | Array, Two Pointers, Sorting |
 | **Link** | [View Problem](https://leetcode.com/problems/4sum/) |
-| **Runtime** | 2026 ms |
-| **Memory** | 474.2 MB |
+| **Runtime** | 21 ms |
+| **Memory** | 17.3 MB |
 
 ## Problem Description
 
