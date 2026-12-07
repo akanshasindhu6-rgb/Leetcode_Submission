@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Merge Sorted Array](./LeetCode/merge-sorted-array) - *Easy*
 - [4Sum](./LeetCode/4sum) - *Medium*
 - [3Sum](./LeetCode/3sum) - *Medium*
 - [Two Sum](./LeetCode/two-sum) - *Easy*
