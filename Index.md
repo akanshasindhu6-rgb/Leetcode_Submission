@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Roman to Integer](./LeetCode/roman-to-integer) - *Easy*
 - [Merge Sorted Array](./LeetCode/merge-sorted-array) - *Easy*
 - [4Sum](./LeetCode/4sum) - *Medium*
 - [3Sum](./LeetCode/3sum) - *Medium*
