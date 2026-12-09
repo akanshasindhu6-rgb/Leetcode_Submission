@@ -8,8 +8,8 @@
 | **Solved On** | December 9, 2026 |
 | **Tags** | String, Stack, Bracket Sequences |
 | **Link** | [View Problem](https://leetcode.com/problems/valid-parentheses/) |
-| **Runtime** | 0 ms |
-| **Memory** | 8.8 MB |
+| **Runtime** | 1 ms |
+| **Memory** | 9 MB |
 
 ## Problem Description
 
