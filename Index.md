@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Rotting Oranges](./LeetCode/rotting-oranges) - *Medium*
 - [Single Number](./LeetCode/single-number) - *Easy*
 - [Valid Parentheses](./LeetCode/valid-parentheses) - *Easy*
 - [Roman to Integer](./LeetCode/roman-to-integer) - *Easy*
