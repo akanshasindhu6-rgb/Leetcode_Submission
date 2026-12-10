@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Single Number](./LeetCode/single-number) - *Easy*
 - [Valid Parentheses](./LeetCode/valid-parentheses) - *Easy*
 - [Roman to Integer](./LeetCode/roman-to-integer) - *Easy*
 - [Merge Sorted Array](./LeetCode/merge-sorted-array) - *Easy*
