@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Trapping Rain Water](./LeetCode/trapping-rain-water) - *Hard*
 - [Rotting Oranges](./LeetCode/rotting-oranges) - *Medium*
 - [Single Number](./LeetCode/single-number) - *Easy*
 - [Valid Parentheses](./LeetCode/valid-parentheses) - *Easy*
