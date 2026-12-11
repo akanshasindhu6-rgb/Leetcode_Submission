@@ -1,13 +1,11 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        map<int,int>mpp;
-        for(int i=0 ; i<nums.size();i++){
-            if(mpp.find(nums[i])!=mpp.end()){
+        sort(nums.begin() ,nums.end());
+        for(int i =1 ; i<=nums.size()-1; i++){
+            if(nums[i]==nums[i-1]){
                 return true;
-            }
-            else{
-                mpp[nums[i]] =1;
+                break;
             }
         }
         return false;
