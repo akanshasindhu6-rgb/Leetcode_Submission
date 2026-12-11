@@ -8,8 +8,8 @@
 | **Solved On** | December 11, 2026 |
 | **Tags** | Array, Hash Table, Sorting |
 | **Link** | [View Problem](https://leetcode.com/problems/contains-duplicate/) |
-| **Runtime** | 174 ms |
-| **Memory** | 115.4 MB |
+| **Runtime** | 25 ms |
+| **Memory** | 83.8 MB |
 
 ## Problem Description
 
