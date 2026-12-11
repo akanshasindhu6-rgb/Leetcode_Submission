@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Sum of Square Numbers](./LeetCode/sum-of-square-numbers) - *Medium*
 - [Contains Duplicate](./LeetCode/contains-duplicate) - *Easy*
 - [Container With Most Water](./LeetCode/container-with-most-water) - *Medium*
 - [Gas Station](./LeetCode/gas-station) - *Medium*
