@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Contains Duplicate](./LeetCode/contains-duplicate) - *Easy*
 - [Container With Most Water](./LeetCode/container-with-most-water) - *Medium*
 - [Gas Station](./LeetCode/gas-station) - *Medium*
 - [Trapping Rain Water](./LeetCode/trapping-rain-water) - *Hard*
