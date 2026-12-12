@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Sort Array By Parity](./LeetCode/sort-array-by-parity) - *Easy*
 - [Minimum Window Substring](./LeetCode/minimum-window-substring) - *Hard*
 - [Sum of Square Numbers](./LeetCode/sum-of-square-numbers) - *Medium*
 - [Contains Duplicate](./LeetCode/contains-duplicate) - *Easy*
