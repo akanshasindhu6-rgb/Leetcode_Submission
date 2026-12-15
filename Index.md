@@ -34,3 +34,6 @@ All solved problems organized by pattern/category.
 
 ## 1000
 - [Codeforces Problem](./Codeforces/Unknown/Codeforces%20Problem) - *Unknown*
+
+## leetcode contest revision questions
+- [Q2. Minimum Cost to Make All Array Elements Equal](./LeetCode/q2-minimum-cost-to-make-all-array-elements-equal) - *Medium*
