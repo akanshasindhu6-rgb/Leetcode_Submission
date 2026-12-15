@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | December 15, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) |
-| **Runtime** | 3 ms |
-| **Memory** | 208.4 MB |
+| **Runtime** | 7 ms |
+| **Memory** | 208.2 MB |
 
 ## Problem Description
 
