@@ -124,7 +124,7 @@ public:
 };
 ```
 If you really found my solution helpful **please upvote it**, as it motivates me to post such kind of codes.
-Lets connect on [Linkdin](https://www.linkedin.com/in/mahesh-vishnoi-a4a47a193/) Or [Telegram](https://t.me/mahesh_vishnoi29)
+
 
 
 </details>
