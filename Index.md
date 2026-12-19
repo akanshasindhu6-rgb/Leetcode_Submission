@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Boats to Save People](./boats-to-save-people) - *Medium*
 - [Valid Sudoku](./valid-sudoku) - *Medium*
 - [Sort Array By Parity](./LeetCode/sort-array-by-parity) - *Easy*
 - [Minimum Window Substring](./LeetCode/minimum-window-substring) - *Hard*
