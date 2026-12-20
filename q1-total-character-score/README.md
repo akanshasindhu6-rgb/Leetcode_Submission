@@ -8,7 +8,7 @@
 | **Solved On** | December 20, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/total-character-score/) |
 | **Runtime** | 6 ms |
-| **Memory** | 32 MB |
+| **Memory** | 31.7 MB |
 
 ## Problem Description
 
