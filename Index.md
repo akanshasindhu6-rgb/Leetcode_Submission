@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Missing Number](./missing-number) - *Easy*
 - [Ugly Number](./ugly-number) - *Easy*
 - [Valid Anagram](./valid-anagram) - *Easy*
 - [Q2. Sum of Subarray Extremum Ratios III](./q2-sum-of-subarray-extremum-ratios-iii) - *Medium*
