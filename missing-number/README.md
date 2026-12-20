@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | December 20, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/missing-number/) |
-| **Runtime** | 42 ms |
-| **Memory** | 29.4 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 22.4 MB |
 
 ## Problem Description
 
