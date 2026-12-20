@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Q2. Sum of Subarray Extremum Ratios III](./q2-sum-of-subarray-extremum-ratios-iii) - *Medium*
 - [Q1. Total Character Score](./q1-total-character-score) - *Easy*
 - [Boats to Save People](./boats-to-save-people) - *Medium*
 - [Valid Sudoku](./valid-sudoku) - *Medium*
