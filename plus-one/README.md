@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | December 21, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/plus-one/) |
-| **Runtime** | 1 ms |
-| **Memory** | 11.6 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 11.7 MB |
 
 ## Problem Description
 
