@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Two Sum](./two-sum) - *Easy*
 - [Codeforces Problem](./codeforces-problem) - *Unknown*
 - [Plus One](./plus-one) - *Easy*
 - [Missing Number](./missing-number) - *Easy*
