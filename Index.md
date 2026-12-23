@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Zigzag Conversion](./zigzag-conversion) - *Medium*
 - [Two Sum](./two-sum) - *Easy*
 - [Codeforces Problem](./codeforces-problem) - *Unknown*
 - [Plus One](./plus-one) - *Easy*
