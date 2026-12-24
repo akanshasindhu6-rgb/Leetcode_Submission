@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Integer to Roman](./integer-to-roman) - *Medium*
 - [Zigzag Conversion](./zigzag-conversion) - *Medium*
 - [Two Sum](./two-sum) - *Easy*
 - [Codeforces Problem](./codeforces-problem) - *Unknown*
