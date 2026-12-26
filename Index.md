@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [3Sum Closest](./3sum-closest) - *Medium*
 - [Longest Common Prefix](./longest-common-prefix) - *Easy*
 - [Integer to Roman](./integer-to-roman) - *Medium*
 - [Zigzag Conversion](./zigzag-conversion) - *Medium*
