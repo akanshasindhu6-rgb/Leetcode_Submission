@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Q1. Maximum Reachable Level](./q1-maximum-reachable-level) - *Easy*
 - [3Sum Closest](./3sum-closest) - *Medium*
 - [Longest Common Prefix](./longest-common-prefix) - *Easy*
 - [Integer to Roman](./integer-to-roman) - *Medium*
