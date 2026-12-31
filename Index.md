@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Search Insert Position](./search-insert-position) - *Easy*
 - [Letter Combinations of a Phone Number](./letter-combinations-of-a-phone-number) - *Medium*
 - [Q1. Maximum Reachable Level](./q1-maximum-reachable-level) - *Easy*
 - [3Sum Closest](./3sum-closest) - *Medium*
