@@ -5,7 +5,7 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Medium |
 | **Language** | cpp |
-| **Solved On** | December 29, 2026 |
+| **Solved On** | January 1, 2027 |
 | **Link** | [View Problem](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) |
 | **Runtime** | 1 ms |
 | **Memory** | 9.2 MB |
